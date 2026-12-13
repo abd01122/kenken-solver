@@ -9,7 +9,9 @@ import time
 
 from src.genetic import (random_individual, compute_fitness, _is_perfect,
                          tournament_selection, crossover, mutate,
-                         conflicted_cells, conflicted_rows, swap_allowed)
+                         conflicted_cells, conflicted_rows, swap_allowed,
+                         roulette_selection, one_point_row_crossover,
+                         inversion_mutation, SELECTIONS, CROSSOVERS, MUTATIONS)
 from src.progress import make_progress
 
 
@@ -76,6 +78,7 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
                   max_evaluations=None, time_limit=None, tournament_size=3,
                   patience=None, guided_mutation=False, local_search_steps=20,
                   local_search_rate=1.0, stats=None, on_progress=None,
+                  selection="tournament", crossover_method="row", mutation="swap",
                   **_ignored):
     """Memetic algorithm; returns (best, best_fitness, history).
 
@@ -91,6 +94,11 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
     statistics in the generation details).  With ``None`` the solver behaves
     exactly as before.
     """
+    for name, value, allowed in (("selection", selection, SELECTIONS),
+                                 ("crossover_method", crossover_method, CROSSOVERS),
+                                 ("mutation", mutation, MUTATIONS)):
+        if value not in allowed:
+            raise ValueError("unknown %s %r; choose from %s" % (name, value, allowed))
     n = puzzle.size
     rng = random.Random(seed) if seed is not None else random
     domains = puzzle.domains
@@ -188,10 +196,19 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
             break
         new_pop = [[row[:] for row in pop[i]] for i in order[:elitism]]
         while len(new_pop) < pop_size:
-            p1 = tournament_selection(pop, fits, tournament_size, rng)
-            p2 = tournament_selection(pop, fits, tournament_size, rng)
-            child = crossover(p1, p2, rng)
-            if guided_mutation:
+            if selection == "roulette":
+                p1 = roulette_selection(pop, fits, rng)
+                p2 = roulette_selection(pop, fits, rng)
+            else:
+                p1 = tournament_selection(pop, fits, tournament_size, rng)
+                p2 = tournament_selection(pop, fits, tournament_size, rng)
+            if crossover_method == "one_point":
+                child = one_point_row_crossover(p1, p2, rng)
+            else:
+                child = crossover(p1, p2, rng)
+            if mutation == "inversion":
+                inversion_mutation(child, mutation_rate, rng, domains)
+            elif guided_mutation:
                 hot = conflicted_rows(child, puzzle)
                 mutate(child, mutation_rate, rng, domains, hot_rows=set(hot),
                        hot_factor=1.0, cold_factor=0.5)

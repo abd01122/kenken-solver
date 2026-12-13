@@ -1,0 +1,821 @@
+puzzle,algorithm,experiment,setting,seed,solved,final_fitness,time_s,generations,evaluations,stopped_by
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),0,True,1.0,0.0149,5,500,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),1,True,1.0,0.0089,4,400,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),2,True,1.0,0.0128,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),3,True,1.0,0.0168,8,800,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),4,True,1.0,0.0123,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),5,True,1.0,0.0128,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),6,True,1.0,0.0085,4,400,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),7,True,1.0,0.0144,7,700,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),8,True,1.0,0.0124,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=3 (baseline),9,True,1.0,0.0121,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=2,0,True,1.0,0.0169,9,900,solved
+4x4_easy,GA,Parent selection,Tournament k=2,1,True,1.0,0.0174,9,900,solved
+4x4_easy,GA,Parent selection,Tournament k=2,2,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=2,3,True,1.0,0.0117,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=2,4,True,1.0,0.0116,6,600,solved
+4x4_easy,GA,Parent selection,Tournament k=2,5,True,1.0,0.0137,7,700,solved
+4x4_easy,GA,Parent selection,Tournament k=2,6,True,1.0,0.0157,8,800,solved
+4x4_easy,GA,Parent selection,Tournament k=2,7,True,1.0,0.014,7,700,solved
+4x4_easy,GA,Parent selection,Tournament k=2,8,True,1.0,0.0098,5,500,solved
+4x4_easy,GA,Parent selection,Tournament k=2,9,True,1.0,0.0139,7,700,solved
+4x4_easy,GA,Parent selection,Roulette wheel,0,True,1.0,0.0131,5,500,solved
+4x4_easy,GA,Parent selection,Roulette wheel,1,True,1.0,0.0351,13,1300,solved
+4x4_easy,GA,Parent selection,Roulette wheel,2,True,1.0,0.0186,7,700,solved
+4x4_easy,GA,Parent selection,Roulette wheel,3,True,1.0,0.0161,6,600,solved
+4x4_easy,GA,Parent selection,Roulette wheel,4,True,1.0,0.0367,4,400,solved
+4x4_easy,GA,Parent selection,Roulette wheel,5,True,1.0,0.0326,12,1200,solved
+4x4_easy,GA,Parent selection,Roulette wheel,6,True,1.0,0.0133,5,500,solved
+4x4_easy,GA,Parent selection,Roulette wheel,7,True,1.0,0.0215,8,800,solved
+4x4_easy,GA,Parent selection,Roulette wheel,8,True,1.0,0.024,9,900,solved
+4x4_easy,GA,Parent selection,Roulette wheel,9,True,1.0,0.0242,9,900,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),0,True,1.0,0.0101,5,500,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),1,True,1.0,0.0082,4,400,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),2,True,1.0,0.012,6,600,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),3,True,1.0,0.0159,8,800,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),4,True,1.0,0.0118,6,600,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),5,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),6,True,1.0,0.0082,4,400,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),7,True,1.0,0.0138,7,700,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),8,True,1.0,0.0122,6,600,solved
+4x4_easy,GA,Crossover,Row-wise uniform (baseline),9,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Crossover,One-point on rows,0,True,1.0,0.0101,5,500,solved
+4x4_easy,GA,Crossover,One-point on rows,1,True,1.0,0.0105,5,500,solved
+4x4_easy,GA,Crossover,One-point on rows,2,True,1.0,0.0108,5,500,solved
+4x4_easy,GA,Crossover,One-point on rows,3,True,1.0,0.01,5,500,solved
+4x4_easy,GA,Crossover,One-point on rows,4,True,1.0,0.0082,4,400,solved
+4x4_easy,GA,Crossover,One-point on rows,5,True,1.0,0.0178,9,900,solved
+4x4_easy,GA,Crossover,One-point on rows,6,True,1.0,0.0082,4,400,solved
+4x4_easy,GA,Crossover,One-point on rows,7,True,1.0,0.0103,5,500,solved
+4x4_easy,GA,Crossover,One-point on rows,8,True,1.0,0.0176,9,900,solved
+4x4_easy,GA,Crossover,One-point on rows,9,True,1.0,0.0062,3,300,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",0,True,1.0,0.0101,5,500,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",1,True,1.0,0.0083,4,400,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",2,True,1.0,0.012,6,600,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",3,True,1.0,0.016,8,800,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",4,True,1.0,0.0117,6,600,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",5,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",6,True,1.0,0.0081,4,400,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",7,True,1.0,0.0137,7,700,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",8,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Mutation,"Swap, guided (baseline)",9,True,1.0,0.0117,6,600,solved
+4x4_easy,GA,Mutation,"Swap, uniform",0,True,1.0,0.0053,4,400,solved
+4x4_easy,GA,Mutation,"Swap, uniform",1,True,1.0,0.0053,4,400,solved
+4x4_easy,GA,Mutation,"Swap, uniform",2,True,1.0,0.0063,5,500,solved
+4x4_easy,GA,Mutation,"Swap, uniform",3,True,1.0,0.0089,7,700,solved
+4x4_easy,GA,Mutation,"Swap, uniform",4,True,1.0,0.0065,5,500,solved
+4x4_easy,GA,Mutation,"Swap, uniform",5,True,1.0,0.0095,8,800,solved
+4x4_easy,GA,Mutation,"Swap, uniform",6,True,1.0,0.0075,6,600,solved
+4x4_easy,GA,Mutation,"Swap, uniform",7,True,1.0,0.0107,9,900,solved
+4x4_easy,GA,Mutation,"Swap, uniform",8,True,1.0,0.0086,7,700,solved
+4x4_easy,GA,Mutation,"Swap, uniform",9,True,1.0,0.0064,5,500,solved
+4x4_easy,GA,Mutation,Inversion inside a row,0,True,1.0,0.0073,6,600,solved
+4x4_easy,GA,Mutation,Inversion inside a row,1,True,1.0,0.0054,4,400,solved
+4x4_easy,GA,Mutation,Inversion inside a row,2,True,1.0,0.0043,3,300,solved
+4x4_easy,GA,Mutation,Inversion inside a row,3,True,1.0,0.0063,5,500,solved
+4x4_easy,GA,Mutation,Inversion inside a row,4,True,1.0,0.0051,4,400,solved
+4x4_easy,GA,Mutation,Inversion inside a row,5,True,1.0,0.0102,9,900,solved
+4x4_easy,GA,Mutation,Inversion inside a row,6,True,1.0,0.0062,5,500,solved
+4x4_easy,GA,Mutation,Inversion inside a row,7,True,1.0,0.0083,7,700,solved
+4x4_easy,GA,Mutation,Inversion inside a row,8,False,0.75,0.1934,200,20000,evaluation budget
+4x4_easy,GA,Mutation,Inversion inside a row,9,True,1.0,0.006,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),0,True,1.0,0.01,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),1,True,1.0,0.0084,4,400,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),2,True,1.0,0.0123,6,600,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),3,True,1.0,0.0159,8,800,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),4,True,1.0,0.0118,6,600,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),5,True,1.0,0.012,6,600,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),6,True,1.0,0.0083,4,400,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),7,True,1.0,0.014,7,700,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),8,True,1.0,0.0118,6,600,solved
+4x4_easy,GA,Mutation rate,Rate 0.15 (baseline),9,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,0,True,1.0,0.0113,6,600,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,1,True,1.0,0.0095,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,2,True,1.0,0.0094,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,3,True,1.0,0.0078,4,400,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,4,True,1.0,0.0095,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,5,True,1.0,0.0146,8,800,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,6,True,1.0,0.0095,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,7,True,1.0,0.0181,10,1000,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,8,True,1.0,0.0199,11,1100,solved
+4x4_easy,GA,Mutation rate,Rate 0.05,9,True,1.0,0.0095,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,0,True,1.0,0.018,8,800,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,1,True,1.0,0.0101,4,400,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,2,True,1.0,0.0087,4,400,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,3,True,1.0,0.0107,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,4,True,1.0,0.0106,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,5,True,1.0,0.0087,4,400,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,6,True,1.0,0.0107,5,500,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,7,True,1.0,0.0126,6,600,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,8,True,1.0,0.0189,9,900,solved
+4x4_easy,GA,Mutation rate,Rate 0.30,9,True,1.0,0.0088,4,400,solved
+4x4_easy,GA,Population size,Population 100 (baseline),0,True,1.0,0.0101,5,500,solved
+4x4_easy,GA,Population size,Population 100 (baseline),1,True,1.0,0.0081,4,400,solved
+4x4_easy,GA,Population size,Population 100 (baseline),2,True,1.0,0.0118,6,600,solved
+4x4_easy,GA,Population size,Population 100 (baseline),3,True,1.0,0.0156,8,800,solved
+4x4_easy,GA,Population size,Population 100 (baseline),4,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Population size,Population 100 (baseline),5,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Population size,Population 100 (baseline),6,True,1.0,0.0082,4,400,solved
+4x4_easy,GA,Population size,Population 100 (baseline),7,True,1.0,0.0138,7,700,solved
+4x4_easy,GA,Population size,Population 100 (baseline),8,True,1.0,0.0118,6,600,solved
+4x4_easy,GA,Population size,Population 100 (baseline),9,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Population size,Population 50,0,False,0.75,0.3462,400,20000,evaluation budget
+4x4_easy,GA,Population size,Population 50,1,True,1.0,0.0079,8,400,solved
+4x4_easy,GA,Population size,Population 50,2,True,1.0,0.0059,6,300,solved
+4x4_easy,GA,Population size,Population 50,3,True,1.0,0.0058,6,300,solved
+4x4_easy,GA,Population size,Population 50,4,True,1.0,0.006,6,300,solved
+4x4_easy,GA,Population size,Population 50,5,True,1.0,0.0079,8,400,solved
+4x4_easy,GA,Population size,Population 50,6,True,1.0,0.0075,8,400,solved
+4x4_easy,GA,Population size,Population 50,7,True,1.0,0.0107,11,550,solved
+4x4_easy,GA,Population size,Population 50,8,True,1.0,0.0049,5,250,solved
+4x4_easy,GA,Population size,Population 50,9,True,1.0,0.005,5,250,solved
+4x4_easy,GA,Population size,Population 200,0,True,1.0,0.0202,5,1000,solved
+4x4_easy,GA,Population size,Population 200,1,True,1.0,0.0202,5,1000,solved
+4x4_easy,GA,Population size,Population 200,2,True,1.0,0.0162,4,800,solved
+4x4_easy,GA,Population size,Population 200,3,True,1.0,0.0197,5,1000,solved
+4x4_easy,GA,Population size,Population 200,4,True,1.0,0.0123,3,600,solved
+4x4_easy,GA,Population size,Population 200,5,True,1.0,0.0162,4,800,solved
+4x4_easy,GA,Population size,Population 200,6,True,1.0,0.0168,4,800,solved
+4x4_easy,GA,Population size,Population 200,7,True,1.0,0.0202,5,1000,solved
+4x4_easy,GA,Population size,Population 200,8,True,1.0,0.0164,4,800,solved
+4x4_easy,GA,Population size,Population 200,9,True,1.0,0.0086,2,400,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),0,True,1.0,0.0101,5,500,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),1,True,1.0,0.0082,4,400,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),2,True,1.0,0.0121,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),3,True,1.0,0.0157,8,800,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),4,True,1.0,0.0118,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),5,True,1.0,0.0119,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),6,True,1.0,0.0081,4,400,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),7,True,1.0,0.014,7,700,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),8,True,1.0,0.0123,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 2 (baseline),9,True,1.0,0.0122,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,0,True,1.0,0.0178,9,900,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,1,True,1.0,0.0161,8,800,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,2,True,1.0,0.0195,10,1000,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,3,True,1.0,0.0121,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,4,True,1.0,0.0138,7,700,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,5,True,1.0,0.0141,7,700,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,6,True,1.0,0.0085,4,400,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,7,True,1.0,0.0143,7,700,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,8,True,1.0,0.0142,7,700,solved
+4x4_easy,GA,Elitism / survivors,Elitism 0,9,True,1.0,0.0161,8,800,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,0,True,1.0,0.0097,5,500,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,1,True,1.0,0.0108,5,500,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,2,True,1.0,0.0078,4,400,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,3,True,1.0,0.0112,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,4,True,1.0,0.0095,5,500,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,5,True,1.0,0.0113,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,6,True,1.0,0.0112,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,7,True,1.0,0.0115,6,600,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,8,True,1.0,0.0061,3,300,solved
+4x4_easy,GA,Elitism / survivors,Elitism 10,9,True,1.0,0.0114,6,600,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,0,True,1.0,0.0107,4,994,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,1,True,1.0,0.0158,6,1590,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,2,True,1.0,0.0131,5,1292,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,3,True,1.0,0.0131,5,1292,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,4,True,1.0,0.0131,5,1292,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,5,True,1.0,0.0209,8,2186,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,6,True,1.0,0.0158,6,1590,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,7,True,1.0,0.0235,9,2484,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,8,True,1.0,0.0212,8,2186,solved
+4x4_easy,GA,Elitism / survivors,Mu + lambda survivors,9,True,1.0,0.0158,6,1590,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),0,True,1.0,0.0039,1,329,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),1,True,1.0,0.0075,3,702,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),2,True,1.0,0.0069,2,631,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),3,True,1.0,0.0038,1,304,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),5,True,1.0,0.0055,2,473,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),8,True,1.0,0.0074,3,654,solved
+4x4_easy,MA,Parent selection,Tournament k=3 (baseline),9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Parent selection,Tournament k=2,0,True,1.0,0.0039,1,329,solved
+4x4_easy,MA,Parent selection,Tournament k=2,1,True,1.0,0.0068,2,616,solved
+4x4_easy,MA,Parent selection,Tournament k=2,2,True,1.0,0.0097,3,937,solved
+4x4_easy,MA,Parent selection,Tournament k=2,3,True,1.0,0.0038,1,304,solved
+4x4_easy,MA,Parent selection,Tournament k=2,4,True,1.0,0.0033,1,251,solved
+4x4_easy,MA,Parent selection,Tournament k=2,5,True,1.0,0.0055,2,491,solved
+4x4_easy,MA,Parent selection,Tournament k=2,6,True,1.0,0.0041,1,356,solved
+4x4_easy,MA,Parent selection,Tournament k=2,7,True,1.0,0.0031,1,246,solved
+4x4_easy,MA,Parent selection,Tournament k=2,8,True,1.0,0.0093,4,880,solved
+4x4_easy,MA,Parent selection,Tournament k=2,9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Parent selection,Roulette wheel,0,True,1.0,0.0039,1,329,solved
+4x4_easy,MA,Parent selection,Roulette wheel,1,True,1.0,0.0144,5,1339,solved
+4x4_easy,MA,Parent selection,Roulette wheel,2,True,1.0,0.007,2,618,solved
+4x4_easy,MA,Parent selection,Roulette wheel,3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Parent selection,Roulette wheel,4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Parent selection,Roulette wheel,5,True,1.0,0.0077,3,664,solved
+4x4_easy,MA,Parent selection,Roulette wheel,6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Parent selection,Roulette wheel,7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Parent selection,Roulette wheel,8,True,1.0,0.0063,2,541,solved
+4x4_easy,MA,Parent selection,Roulette wheel,9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),0,True,1.0,0.0038,1,329,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),1,True,1.0,0.0076,3,702,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),2,True,1.0,0.0068,2,631,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),4,True,1.0,0.0033,1,251,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),5,True,1.0,0.0053,2,473,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),7,True,1.0,0.0031,1,246,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),8,True,1.0,0.0072,3,654,solved
+4x4_easy,MA,Crossover,Row-wise uniform (baseline),9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Crossover,One-point on rows,0,True,1.0,0.004,1,329,solved
+4x4_easy,MA,Crossover,One-point on rows,1,True,1.0,0.0091,3,861,solved
+4x4_easy,MA,Crossover,One-point on rows,2,True,1.0,0.0097,3,879,solved
+4x4_easy,MA,Crossover,One-point on rows,3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Crossover,One-point on rows,4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Crossover,One-point on rows,5,True,1.0,0.0078,3,689,solved
+4x4_easy,MA,Crossover,One-point on rows,6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Crossover,One-point on rows,7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Crossover,One-point on rows,8,True,1.0,0.0058,2,497,solved
+4x4_easy,MA,Crossover,One-point on rows,9,True,1.0,0.0032,1,245,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",0,True,1.0,0.0038,1,329,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",1,True,1.0,0.0076,3,702,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",2,True,1.0,0.0068,2,631,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",4,True,1.0,0.0032,1,251,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",5,True,1.0,0.0053,2,473,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",7,True,1.0,0.0031,1,246,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",8,True,1.0,0.0073,3,654,solved
+4x4_easy,MA,Mutation,"Swap, uniform (baseline)",9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Mutation,"Swap, guided",0,True,1.0,0.0039,1,329,solved
+4x4_easy,MA,Mutation,"Swap, guided",1,True,1.0,0.0084,3,702,solved
+4x4_easy,MA,Mutation,"Swap, guided",2,True,1.0,0.0072,2,631,solved
+4x4_easy,MA,Mutation,"Swap, guided",3,True,1.0,0.0041,1,304,solved
+4x4_easy,MA,Mutation,"Swap, guided",4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Mutation,"Swap, guided",5,True,1.0,0.0059,2,473,solved
+4x4_easy,MA,Mutation,"Swap, guided",6,True,1.0,0.0044,1,356,solved
+4x4_easy,MA,Mutation,"Swap, guided",7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Mutation,"Swap, guided",8,True,1.0,0.0383,5,887,solved
+4x4_easy,MA,Mutation,"Swap, guided",9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Mutation,Inversion inside a row,0,True,1.0,0.0038,1,329,solved
+4x4_easy,MA,Mutation,Inversion inside a row,1,True,1.0,0.007,3,639,solved
+4x4_easy,MA,Mutation,Inversion inside a row,2,True,1.0,0.0052,2,483,solved
+4x4_easy,MA,Mutation,Inversion inside a row,3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Mutation,Inversion inside a row,4,True,1.0,0.0032,1,251,solved
+4x4_easy,MA,Mutation,Inversion inside a row,5,True,1.0,0.0063,2,567,solved
+4x4_easy,MA,Mutation,Inversion inside a row,6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Mutation,Inversion inside a row,7,True,1.0,0.0031,1,246,solved
+4x4_easy,MA,Mutation,Inversion inside a row,8,True,1.0,0.0054,2,475,solved
+4x4_easy,MA,Mutation,Inversion inside a row,9,True,1.0,0.0032,1,245,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),0,True,1.0,0.004,1,329,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),1,True,1.0,0.0076,3,702,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),2,True,1.0,0.0069,2,631,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),5,True,1.0,0.0055,2,473,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),7,True,1.0,0.0029,1,246,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),8,True,1.0,0.0075,3,654,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),9,True,1.0,0.0032,1,245,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),0,True,1.0,0.0038,1,329,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),1,True,1.0,0.0076,3,702,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),2,True,1.0,0.0068,2,631,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),4,True,1.0,0.0033,1,251,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),5,True,1.0,0.0053,2,473,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),7,True,1.0,0.0031,1,246,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),8,True,1.0,0.0073,3,654,solved
+4x4_easy,MA,Mutation rate,Rate 0.15 (baseline),9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,0,True,1.0,0.004,1,329,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,1,True,1.0,0.0087,3,837,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,2,True,1.0,0.0066,2,620,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,3,True,1.0,0.0039,1,304,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,5,True,1.0,0.0059,2,532,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,6,True,1.0,0.0043,1,356,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,8,True,1.0,0.0053,2,469,solved
+4x4_easy,MA,Mutation rate,Rate 0.05,9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,0,True,1.0,0.0039,1,329,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,1,True,1.0,0.0071,2,639,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,2,True,1.0,0.0078,3,725,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,4,True,1.0,0.0033,1,251,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,5,True,1.0,0.0058,2,508,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,7,True,1.0,0.0032,1,246,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,8,True,1.0,0.0056,2,482,solved
+4x4_easy,MA,Mutation rate,Rate 0.30,9,True,1.0,0.0032,1,245,solved
+4x4_easy,MA,Population size,Population 50 (baseline),0,True,1.0,0.004,1,329,solved
+4x4_easy,MA,Population size,Population 50 (baseline),1,True,1.0,0.0075,3,702,solved
+4x4_easy,MA,Population size,Population 50 (baseline),2,True,1.0,0.0068,2,631,solved
+4x4_easy,MA,Population size,Population 50 (baseline),3,True,1.0,0.0038,1,304,solved
+4x4_easy,MA,Population size,Population 50 (baseline),4,True,1.0,0.003,1,251,solved
+4x4_easy,MA,Population size,Population 50 (baseline),5,True,1.0,0.0053,2,473,solved
+4x4_easy,MA,Population size,Population 50 (baseline),6,True,1.0,0.0043,1,356,solved
+4x4_easy,MA,Population size,Population 50 (baseline),7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Population size,Population 50 (baseline),8,True,1.0,0.0074,3,654,solved
+4x4_easy,MA,Population size,Population 50 (baseline),9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Population size,Population 30,0,True,1.0,0.0028,1,241,solved
+4x4_easy,MA,Population size,Population 30,1,True,1.0,0.005,3,471,solved
+4x4_easy,MA,Population size,Population 30,2,True,1.0,0.0065,4,618,solved
+4x4_easy,MA,Population size,Population 30,3,True,1.0,0.0021,1,175,solved
+4x4_easy,MA,Population size,Population 30,4,True,1.0,0.0018,1,138,solved
+4x4_easy,MA,Population size,Population 30,5,True,1.0,0.0036,2,312,solved
+4x4_easy,MA,Population size,Population 30,6,True,1.0,0.0028,1,231,solved
+4x4_easy,MA,Population size,Population 30,7,True,1.0,0.0039,2,356,solved
+4x4_easy,MA,Population size,Population 30,8,True,1.0,0.0043,3,371,solved
+4x4_easy,MA,Population size,Population 30,9,True,1.0,0.0025,1,213,solved
+4x4_easy,MA,Population size,Population 100,0,True,1.0,0.0066,1,534,solved
+4x4_easy,MA,Population size,Population 100,1,True,1.0,0.0147,2,1329,solved
+4x4_easy,MA,Population size,Population 100,2,True,1.0,0.0075,1,627,solved
+4x4_easy,MA,Population size,Population 100,3,True,1.0,0.0056,1,438,solved
+4x4_easy,MA,Population size,Population 100,4,True,1.0,0.006,1,468,solved
+4x4_easy,MA,Population size,Population 100,5,True,1.0,0.0077,1,625,solved
+4x4_easy,MA,Population size,Population 100,6,True,1.0,0.0076,1,634,solved
+4x4_easy,MA,Population size,Population 100,7,True,1.0,0.0056,1,439,solved
+4x4_easy,MA,Population size,Population 100,8,True,1.0,0.0125,2,1121,solved
+4x4_easy,MA,Population size,Population 100,9,True,1.0,0.0058,1,451,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),0,True,1.0,0.0042,1,329,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),1,True,1.0,0.0075,3,702,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),2,True,1.0,0.0068,2,631,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),3,True,1.0,0.0039,1,304,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),5,True,1.0,0.0054,2,473,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),6,True,1.0,0.0043,1,356,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),7,True,1.0,0.0029,1,246,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),8,True,1.0,0.0073,3,654,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),9,True,1.0,0.0033,1,245,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),0,True,1.0,0.0038,1,329,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),1,True,1.0,0.0074,3,702,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),2,True,1.0,0.0069,2,631,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),3,True,1.0,0.0037,1,304,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),5,True,1.0,0.0055,2,473,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),8,True,1.0,0.0074,3,654,solved
+4x4_easy,MA,Elitism / survivors,Elitism 2 (baseline),9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,0,True,1.0,0.0038,1,329,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,1,True,1.0,0.0104,4,978,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,2,True,1.0,0.0068,2,631,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,3,True,1.0,0.0038,1,304,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,4,True,1.0,0.0033,1,251,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,5,True,1.0,0.0054,2,473,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,7,True,1.0,0.0032,1,246,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,8,True,1.0,0.0102,4,950,solved
+4x4_easy,MA,Elitism / survivors,Elitism 0,9,True,1.0,0.0032,1,245,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,0,True,1.0,0.004,1,329,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,1,True,1.0,0.0103,5,975,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,2,True,1.0,0.0064,2,582,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,3,True,1.0,0.0038,1,304,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,4,True,1.0,0.0031,1,251,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,5,True,1.0,0.0055,2,473,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,7,True,1.0,0.003,1,246,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,8,True,1.0,0.0071,3,647,solved
+4x4_easy,MA,Elitism / survivors,Elitism 10,9,True,1.0,0.0033,1,245,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),0,True,1.0,0.0038,1,329,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),1,True,1.0,0.0077,3,702,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),2,True,1.0,0.0068,2,631,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),3,True,1.0,0.0038,1,304,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),4,True,1.0,0.0032,1,251,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),5,True,1.0,0.0055,2,473,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),6,True,1.0,0.0042,1,356,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),7,True,1.0,0.0031,1,246,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),8,True,1.0,0.0073,3,654,solved
+4x4_easy,MA,Local search,Local search rate 0.2 (baseline),9,True,1.0,0.0031,1,245,solved
+4x4_easy,MA,Local search,Local search off (rate 0),0,False,0.75,0.2127,400,20000,evaluation budget
+4x4_easy,MA,Local search,Local search off (rate 0),1,True,1.0,0.0041,7,350,solved
+4x4_easy,MA,Local search,Local search off (rate 0),2,True,1.0,0.0041,7,350,solved
+4x4_easy,MA,Local search,Local search off (rate 0),3,True,1.0,0.0045,8,400,solved
+4x4_easy,MA,Local search,Local search off (rate 0),4,True,1.0,0.0036,5,250,solved
+4x4_easy,MA,Local search,Local search off (rate 0),5,True,1.0,0.0054,9,450,solved
+4x4_easy,MA,Local search,Local search off (rate 0),6,False,0.75,0.2127,400,20000,evaluation budget
+4x4_easy,MA,Local search,Local search off (rate 0),7,True,1.0,0.0058,10,500,solved
+4x4_easy,MA,Local search,Local search off (rate 0),8,True,1.0,0.003,5,250,solved
+4x4_easy,MA,Local search,Local search off (rate 0),9,True,1.0,0.0041,7,350,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),0,True,1.0,0.013,1,1213,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),1,True,1.0,0.013,1,1241,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),2,True,1.0,0.0135,1,1286,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),3,True,1.0,0.0125,1,1184,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),4,True,1.0,0.0127,1,1236,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),5,True,1.0,0.013,1,1276,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),6,True,1.0,0.0133,1,1265,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),7,True,1.0,0.0135,1,1274,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),8,True,1.0,0.012,1,1149,solved
+4x4_easy,MA,Local search,Local search on every child (rate 1.0),9,True,1.0,0.0146,1,1220,solved
+4x4_easy,MA,Local search,Local search 20 steps,0,True,1.0,0.0049,1,333,solved
+4x4_easy,MA,Local search,Local search 20 steps,1,True,1.0,0.004,1,340,solved
+4x4_easy,MA,Local search,Local search 20 steps,2,True,1.0,0.0071,2,662,solved
+4x4_easy,MA,Local search,Local search 20 steps,3,True,1.0,0.0044,1,363,solved
+4x4_easy,MA,Local search,Local search 20 steps,4,True,1.0,0.0038,1,316,solved
+4x4_easy,MA,Local search,Local search 20 steps,5,True,1.0,0.0044,1,371,solved
+4x4_easy,MA,Local search,Local search 20 steps,6,True,1.0,0.0041,1,354,solved
+4x4_easy,MA,Local search,Local search 20 steps,7,True,1.0,0.0039,1,348,solved
+4x4_easy,MA,Local search,Local search 20 steps,8,True,1.0,0.0031,1,236,solved
+4x4_easy,MA,Local search,Local search 20 steps,9,True,1.0,0.0059,2,513,solved
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),0,False,0.8778,1.5655,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),1,False,0.8778,1.5242,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),2,True,1.0,0.0639,17,1700,solved
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),3,True,1.0,0.0947,27,2700,solved
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),4,False,0.9444,1.5447,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),5,False,0.8778,1.5535,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),6,False,0.8778,1.5526,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),7,True,1.0,0.0904,26,2600,solved
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),8,True,1.0,0.144,45,4500,solved
+6x6_medium,GA,Parent selection,Tournament k=3 (baseline),9,False,0.8778,1.5734,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=2,0,False,0.8778,1.5797,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=2,1,False,0.9333,1.5259,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=2,2,True,1.0,0.1177,34,3400,solved
+6x6_medium,GA,Parent selection,Tournament k=2,3,False,0.9444,1.5871,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=2,4,True,1.0,0.1173,34,3400,solved
+6x6_medium,GA,Parent selection,Tournament k=2,5,False,0.8778,1.6096,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=2,6,False,0.9333,1.5472,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=2,7,False,0.9444,1.5817,500,50000,generations
+6x6_medium,GA,Parent selection,Tournament k=2,8,True,1.0,0.0928,25,2500,solved
+6x6_medium,GA,Parent selection,Tournament k=2,9,True,1.0,0.9078,283,28300,solved
+6x6_medium,GA,Parent selection,Roulette wheel,0,False,0.8778,2.0935,500,50000,generations
+6x6_medium,GA,Parent selection,Roulette wheel,1,False,0.8778,2.0818,500,50000,generations
+6x6_medium,GA,Parent selection,Roulette wheel,2,True,1.0,0.2404,58,5800,solved
+6x6_medium,GA,Parent selection,Roulette wheel,3,False,0.8778,2.0969,500,50000,generations
+6x6_medium,GA,Parent selection,Roulette wheel,4,True,1.0,0.2861,68,6800,solved
+6x6_medium,GA,Parent selection,Roulette wheel,5,False,0.9444,2.0752,500,50000,generations
+6x6_medium,GA,Parent selection,Roulette wheel,6,False,0.9333,2.0427,500,50000,generations
+6x6_medium,GA,Parent selection,Roulette wheel,7,False,0.9333,2.0303,500,50000,generations
+6x6_medium,GA,Parent selection,Roulette wheel,8,False,0.9333,2.0296,500,50000,generations
+6x6_medium,GA,Parent selection,Roulette wheel,9,False,0.8778,2.0874,500,50000,generations
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),0,False,0.8778,1.585,500,50000,generations
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),1,False,0.8778,1.5304,500,50000,generations
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),2,True,1.0,0.0677,17,1700,solved
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),3,True,1.0,0.1065,27,2700,solved
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),4,False,0.9444,1.5892,500,50000,generations
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),5,False,0.8778,1.5648,500,50000,generations
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),6,False,0.8778,1.5582,500,50000,generations
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),7,True,1.0,0.0904,26,2600,solved
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),8,True,1.0,0.1455,45,4500,solved
+6x6_medium,GA,Crossover,Row-wise uniform (baseline),9,False,0.8778,1.5644,500,50000,generations
+6x6_medium,GA,Crossover,One-point on rows,0,False,0.9333,1.5158,500,50000,generations
+6x6_medium,GA,Crossover,One-point on rows,1,False,0.8778,1.5813,500,50000,generations
+6x6_medium,GA,Crossover,One-point on rows,2,True,1.0,0.0589,15,1500,solved
+6x6_medium,GA,Crossover,One-point on rows,3,True,1.0,1.0823,330,33000,solved
+6x6_medium,GA,Crossover,One-point on rows,4,True,1.0,0.1476,44,4400,solved
+6x6_medium,GA,Crossover,One-point on rows,5,False,0.8778,1.6175,500,50000,generations
+6x6_medium,GA,Crossover,One-point on rows,6,False,0.9333,1.5131,500,50000,generations
+6x6_medium,GA,Crossover,One-point on rows,7,True,1.0,0.1821,55,5500,solved
+6x6_medium,GA,Crossover,One-point on rows,8,True,1.0,0.1161,34,3400,solved
+6x6_medium,GA,Crossover,One-point on rows,9,False,0.9333,1.4876,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",0,False,0.8778,1.5882,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",1,False,0.8778,1.5439,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",2,True,1.0,0.0638,17,1700,solved
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",3,True,1.0,0.095,27,2700,solved
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",4,False,0.9444,1.5438,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",5,False,0.8778,1.5674,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",6,False,0.8778,1.5866,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",7,True,1.0,0.0897,26,2600,solved
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",8,True,1.0,0.145,45,4500,solved
+6x6_medium,GA,Mutation,"Swap, guided (baseline)",9,False,0.8778,1.5349,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, uniform",0,False,0.8778,0.8475,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, uniform",1,False,0.8778,0.881,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, uniform",2,True,1.0,0.0378,18,1800,solved
+6x6_medium,GA,Mutation,"Swap, uniform",3,True,1.0,0.0513,26,2600,solved
+6x6_medium,GA,Mutation,"Swap, uniform",4,False,0.9444,0.847,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, uniform",5,False,0.8778,0.8483,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, uniform",6,False,0.8778,0.8834,500,50000,generations
+6x6_medium,GA,Mutation,"Swap, uniform",7,True,1.0,0.0958,58,5800,solved
+6x6_medium,GA,Mutation,"Swap, uniform",8,True,1.0,0.0679,38,3800,solved
+6x6_medium,GA,Mutation,"Swap, uniform",9,False,0.8778,0.8523,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,0,False,0.9333,0.8037,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,1,False,0.9333,0.7953,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,2,False,0.9444,0.8059,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,3,False,0.7833,0.8082,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,4,False,0.6889,0.7907,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,5,True,1.0,0.0552,32,3200,solved
+6x6_medium,GA,Mutation,Inversion inside a row,6,False,0.9333,0.8091,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,7,False,0.9444,0.7879,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,8,False,0.9444,0.792,500,50000,generations
+6x6_medium,GA,Mutation,Inversion inside a row,9,False,0.9333,0.7967,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),0,False,0.8778,1.5659,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),1,False,0.8778,1.5155,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),2,True,1.0,0.0638,17,1700,solved
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),3,True,1.0,0.0943,27,2700,solved
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),4,False,0.9444,1.5369,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),5,False,0.8778,1.5658,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),6,False,0.8778,1.5563,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),7,True,1.0,0.0907,26,2600,solved
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),8,True,1.0,0.1451,45,4500,solved
+6x6_medium,GA,Mutation rate,Rate 0.15 (baseline),9,False,0.8778,1.5352,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,0,False,0.8778,1.4545,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,1,False,0.9333,1.4067,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,2,False,0.9333,1.3918,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,3,False,0.9444,1.4416,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,4,False,0.7556,1.4949,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,5,False,0.9333,1.4236,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,6,False,0.9444,1.4104,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,7,False,0.9333,1.405,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.05,8,True,1.0,0.3895,138,13800,solved
+6x6_medium,GA,Mutation rate,Rate 0.05,9,False,0.8778,1.4344,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,0,False,0.8778,1.7744,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,1,False,0.8778,1.7915,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,2,True,1.0,0.111,29,2900,solved
+6x6_medium,GA,Mutation rate,Rate 0.30,3,True,1.0,0.1483,40,4000,solved
+6x6_medium,GA,Mutation rate,Rate 0.30,4,False,0.9444,1.7959,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,5,False,0.8778,1.7827,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,6,False,0.9333,1.6933,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,7,False,0.9444,1.7698,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,8,False,0.9333,1.6934,500,50000,generations
+6x6_medium,GA,Mutation rate,Rate 0.30,9,False,0.8778,1.7747,500,50000,generations
+6x6_medium,GA,Population size,Population 100 (baseline),0,False,0.8778,1.5786,500,50000,generations
+6x6_medium,GA,Population size,Population 100 (baseline),1,False,0.8778,1.5199,500,50000,generations
+6x6_medium,GA,Population size,Population 100 (baseline),2,True,1.0,0.064,17,1700,solved
+6x6_medium,GA,Population size,Population 100 (baseline),3,True,1.0,0.0946,27,2700,solved
+6x6_medium,GA,Population size,Population 100 (baseline),4,False,0.9444,1.5184,500,50000,generations
+6x6_medium,GA,Population size,Population 100 (baseline),5,False,0.8778,1.5771,500,50000,generations
+6x6_medium,GA,Population size,Population 100 (baseline),6,False,0.8778,1.5965,500,50000,generations
+6x6_medium,GA,Population size,Population 100 (baseline),7,True,1.0,0.0916,26,2600,solved
+6x6_medium,GA,Population size,Population 100 (baseline),8,True,1.0,0.1491,45,4500,solved
+6x6_medium,GA,Population size,Population 100 (baseline),9,False,0.8778,1.5463,500,50000,generations
+6x6_medium,GA,Population size,Population 50,0,False,0.8778,0.7606,500,25000,generations
+6x6_medium,GA,Population size,Population 50,1,False,0.8778,0.7749,500,25000,generations
+6x6_medium,GA,Population size,Population 50,2,False,0.9333,0.7294,500,25000,generations
+6x6_medium,GA,Population size,Population 50,3,False,0.9444,0.7562,500,25000,generations
+6x6_medium,GA,Population size,Population 50,4,False,0.8778,0.7677,500,25000,generations
+6x6_medium,GA,Population size,Population 50,5,False,0.9333,0.7338,500,25000,generations
+6x6_medium,GA,Population size,Population 50,6,False,0.9333,0.7403,500,25000,generations
+6x6_medium,GA,Population size,Population 50,7,False,0.8667,0.768,500,25000,generations
+6x6_medium,GA,Population size,Population 50,8,True,1.0,0.0594,36,1800,solved
+6x6_medium,GA,Population size,Population 50,9,False,0.9333,0.7611,500,25000,generations
+6x6_medium,GA,Population size,Population 200,0,False,0.8778,3.1216,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,1,False,0.8778,3.154,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,2,False,0.9444,3.0946,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,3,False,0.9444,3.0579,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,4,False,0.9333,2.9978,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,5,False,0.9333,3.0051,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,6,False,0.9333,2.9545,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,7,False,0.9333,3.0078,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,8,False,0.9333,3.0493,500,100000,evaluation budget
+6x6_medium,GA,Population size,Population 200,9,False,0.8778,3.1175,500,100000,evaluation budget
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),0,False,0.8778,1.5849,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),1,False,0.8778,1.5224,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),2,True,1.0,0.0637,17,1700,solved
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),3,True,1.0,0.0953,27,2700,solved
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),4,False,0.9444,1.541,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),5,False,0.8778,1.5957,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),6,False,0.8778,1.5781,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),7,True,1.0,0.0905,26,2600,solved
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),8,True,1.0,0.1459,45,4500,solved
+6x6_medium,GA,Elitism / survivors,Elitism 2 (baseline),9,False,0.8778,1.5337,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,0,False,0.8778,1.5789,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,1,False,0.9333,1.5656,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,2,False,0.9444,1.568,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,3,False,0.9333,1.514,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,4,False,0.8778,1.6136,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,5,False,0.8778,1.5569,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,6,False,0.8778,1.6018,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,7,True,1.0,0.5622,175,17500,solved
+6x6_medium,GA,Elitism / survivors,Elitism 0,8,False,0.8889,1.6073,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 0,9,False,0.8778,1.5878,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 10,0,False,0.6889,1.5568,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 10,1,False,0.8778,1.4932,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 10,2,False,0.9333,1.4214,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 10,3,False,0.9333,1.3955,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 10,4,True,1.0,0.7729,261,26100,solved
+6x6_medium,GA,Elitism / survivors,Elitism 10,5,False,0.8778,1.4871,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 10,6,False,0.9333,1.4169,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Elitism 10,7,True,1.0,0.7122,248,24800,solved
+6x6_medium,GA,Elitism / survivors,Elitism 10,8,True,1.0,0.0701,20,2000,solved
+6x6_medium,GA,Elitism / survivors,Elitism 10,9,False,0.8778,1.4802,500,50000,generations
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,0,True,1.0,0.4945,111,32880,solved
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,1,False,0.9333,1.5258,337,100228,evaluation budget
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,2,False,0.8778,1.5181,337,100228,evaluation budget
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,3,False,0.9333,1.466,337,100228,evaluation budget
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,4,False,0.9444,1.5287,337,100228,evaluation budget
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,5,False,0.8778,1.5377,337,100228,evaluation budget
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,6,False,0.8778,1.5167,337,100228,evaluation budget
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,7,True,1.0,0.1237,26,7550,solved
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,8,True,1.0,0.1351,28,8146,solved
+6x6_medium,GA,Elitism / survivors,Mu + lambda survivors,9,False,0.8778,1.5004,337,100228,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),0,False,0.9333,1.5269,420,100012,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),1,False,0.9333,1.4885,441,100035,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),2,False,0.9333,1.4885,444,100032,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),3,True,1.0,0.2135,42,14534,solved
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),4,True,1.0,0.0572,7,3861,solved
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),5,True,1.0,0.0847,13,5827,solved
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),6,True,1.0,0.0765,9,5379,solved
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),7,False,0.9333,1.4938,445,100058,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),8,True,1.0,0.055,7,3699,solved
+6x6_medium,MA,Parent selection,Tournament k=3 (baseline),9,True,1.0,0.0678,8,4758,solved
+6x6_medium,MA,Parent selection,Tournament k=2,0,True,1.0,1.4978,344,99824,solved
+6x6_medium,MA,Parent selection,Tournament k=2,1,True,1.0,0.0326,4,2119,solved
+6x6_medium,MA,Parent selection,Tournament k=2,2,False,0.9333,1.461,346,100030,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=2,3,False,0.9333,1.4944,366,100040,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=2,4,True,1.0,0.0588,8,3981,solved
+6x6_medium,MA,Parent selection,Tournament k=2,5,False,0.9333,1.4707,358,100056,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=2,6,True,1.0,0.0619,9,4250,solved
+6x6_medium,MA,Parent selection,Tournament k=2,7,False,0.9333,1.4601,371,100012,evaluation budget
+6x6_medium,MA,Parent selection,Tournament k=2,8,True,1.0,0.0483,6,3224,solved
+6x6_medium,MA,Parent selection,Tournament k=2,9,True,1.0,0.6441,150,44251,solved
+6x6_medium,MA,Parent selection,Roulette wheel,0,True,1.0,0.3369,56,23146,solved
+6x6_medium,MA,Parent selection,Roulette wheel,1,False,0.9444,1.4868,308,100024,evaluation budget
+6x6_medium,MA,Parent selection,Roulette wheel,2,False,0.9333,1.5018,313,100026,evaluation budget
+6x6_medium,MA,Parent selection,Roulette wheel,3,False,0.9333,1.5289,325,100033,evaluation budget
+6x6_medium,MA,Parent selection,Roulette wheel,4,False,0.9333,1.5638,323,100014,evaluation budget
+6x6_medium,MA,Parent selection,Roulette wheel,5,True,1.0,0.2644,48,17711,solved
+6x6_medium,MA,Parent selection,Roulette wheel,6,True,1.0,0.132,20,9036,solved
+6x6_medium,MA,Parent selection,Roulette wheel,7,False,0.9333,1.5178,326,100025,evaluation budget
+6x6_medium,MA,Parent selection,Roulette wheel,8,True,1.0,0.289,51,20024,solved
+6x6_medium,MA,Parent selection,Roulette wheel,9,True,1.0,0.0927,13,6665,solved
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),0,False,0.9333,1.5086,420,100012,evaluation budget
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),1,False,0.9333,1.4943,441,100035,evaluation budget
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),2,False,0.9333,1.488,444,100032,evaluation budget
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),3,True,1.0,0.2132,42,14534,solved
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),4,True,1.0,0.057,7,3861,solved
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),5,True,1.0,0.0844,13,5827,solved
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),6,True,1.0,0.0763,9,5379,solved
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),7,False,0.9333,1.4863,445,100058,evaluation budget
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),8,True,1.0,0.0552,7,3699,solved
+6x6_medium,MA,Crossover,Row-wise uniform (baseline),9,True,1.0,0.0677,8,4758,solved
+6x6_medium,MA,Crossover,One-point on rows,0,True,1.0,0.0602,8,4293,solved
+6x6_medium,MA,Crossover,One-point on rows,1,True,1.0,0.0703,10,4942,solved
+6x6_medium,MA,Crossover,One-point on rows,2,True,1.0,0.0745,9,5357,solved
+6x6_medium,MA,Crossover,One-point on rows,3,True,1.0,0.08,12,5500,solved
+6x6_medium,MA,Crossover,One-point on rows,4,True,1.0,0.0796,9,5620,solved
+6x6_medium,MA,Crossover,One-point on rows,5,True,1.0,0.1397,26,9984,solved
+6x6_medium,MA,Crossover,One-point on rows,6,False,0.9333,1.5579,433,100011,evaluation budget
+6x6_medium,MA,Crossover,One-point on rows,7,False,0.9333,1.4999,420,100040,evaluation budget
+6x6_medium,MA,Crossover,One-point on rows,8,True,1.0,0.246,45,17016,solved
+6x6_medium,MA,Crossover,One-point on rows,9,True,1.0,0.8081,224,54083,solved
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",0,False,0.9333,1.5154,420,100012,evaluation budget
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",1,False,0.9333,1.4899,441,100035,evaluation budget
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",2,False,0.9333,1.5287,444,100032,evaluation budget
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",3,True,1.0,0.2117,42,14534,solved
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",4,True,1.0,0.0571,7,3861,solved
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",5,True,1.0,0.0858,13,5827,solved
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",6,True,1.0,0.0767,9,5379,solved
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",7,False,0.9333,1.5,445,100058,evaluation budget
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",8,True,1.0,0.0555,7,3699,solved
+6x6_medium,MA,Mutation,"Swap, uniform (baseline)",9,True,1.0,0.0685,8,4758,solved
+6x6_medium,MA,Mutation,"Swap, guided",0,False,0.9333,1.858,500,98256,generations
+6x6_medium,MA,Mutation,"Swap, guided",1,False,0.9333,1.7625,500,94438,generations
+6x6_medium,MA,Mutation,"Swap, guided",2,False,0.9333,1.6857,500,90889,generations
+6x6_medium,MA,Mutation,"Swap, guided",3,True,1.0,1.4807,396,79728,solved
+6x6_medium,MA,Mutation,"Swap, guided",4,True,1.0,0.0709,8,4414,solved
+6x6_medium,MA,Mutation,"Swap, guided",5,False,0.9333,1.6774,500,91296,generations
+6x6_medium,MA,Mutation,"Swap, guided",6,True,1.0,0.0874,9,5733,solved
+6x6_medium,MA,Mutation,"Swap, guided",7,True,1.0,0.3894,95,20826,solved
+6x6_medium,MA,Mutation,"Swap, guided",8,True,1.0,0.0581,7,3555,solved
+6x6_medium,MA,Mutation,"Swap, guided",9,True,1.0,0.1379,22,8587,solved
+6x6_medium,MA,Mutation,Inversion inside a row,0,True,1.0,0.0806,11,5879,solved
+6x6_medium,MA,Mutation,Inversion inside a row,1,True,1.0,0.3096,110,20997,solved
+6x6_medium,MA,Mutation,Inversion inside a row,2,True,1.0,0.0495,6,3345,solved
+6x6_medium,MA,Mutation,Inversion inside a row,3,False,0.9333,1.3079,500,84322,generations
+6x6_medium,MA,Mutation,Inversion inside a row,4,False,0.9333,1.3858,500,90834,generations
+6x6_medium,MA,Mutation,Inversion inside a row,5,True,1.0,0.0806,11,5651,solved
+6x6_medium,MA,Mutation,Inversion inside a row,6,True,1.0,0.0445,6,2879,solved
+6x6_medium,MA,Mutation,Inversion inside a row,7,False,0.9333,1.2243,500,81515,generations
+6x6_medium,MA,Mutation,Inversion inside a row,8,False,0.9333,1.3218,500,87612,generations
+6x6_medium,MA,Mutation,Inversion inside a row,9,False,0.9333,1.3111,500,85534,generations
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),0,False,0.9333,1.4974,420,100012,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),1,False,0.9333,1.492,441,100035,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),2,False,0.9333,1.4695,444,100032,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),3,True,1.0,0.2122,42,14534,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),4,True,1.0,0.057,7,3861,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),5,True,1.0,0.0845,13,5827,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),6,True,1.0,0.0762,9,5379,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),7,False,0.9333,1.4849,445,100058,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),8,True,1.0,0.0545,7,3699,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),9,True,1.0,0.0677,8,4758,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),0,False,0.9333,1.5025,420,100012,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),1,False,0.9333,1.4833,441,100035,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),2,False,0.9333,1.4838,444,100032,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),3,True,1.0,0.2103,42,14534,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),4,True,1.0,0.0572,7,3861,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),5,True,1.0,0.0844,13,5827,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),6,True,1.0,0.0768,9,5379,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),7,False,0.9333,1.5048,445,100058,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),8,True,1.0,0.0549,7,3699,solved
+6x6_medium,MA,Mutation rate,Rate 0.15 (baseline),9,True,1.0,0.0675,8,4758,solved
+6x6_medium,MA,Mutation rate,Rate 0.05,0,False,0.9333,1.17,500,80182,generations
+6x6_medium,MA,Mutation rate,Rate 0.05,1,True,1.0,0.0336,4,2189,solved
+6x6_medium,MA,Mutation rate,Rate 0.05,2,False,0.9333,1.2133,500,79375,generations
+6x6_medium,MA,Mutation rate,Rate 0.05,3,False,0.9333,1.2218,500,79669,generations
+6x6_medium,MA,Mutation rate,Rate 0.05,4,True,1.0,0.0517,6,3578,solved
+6x6_medium,MA,Mutation rate,Rate 0.05,5,True,1.0,0.0698,11,4885,solved
+6x6_medium,MA,Mutation rate,Rate 0.05,6,False,0.9333,1.2092,500,79238,generations
+6x6_medium,MA,Mutation rate,Rate 0.05,7,False,0.9333,1.1332,500,77619,generations
+6x6_medium,MA,Mutation rate,Rate 0.05,8,True,1.0,0.073,11,5133,solved
+6x6_medium,MA,Mutation rate,Rate 0.05,9,False,0.9333,1.0813,500,74255,generations
+6x6_medium,MA,Mutation rate,Rate 0.30,0,False,0.9333,1.497,285,100047,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.30,1,True,1.0,0.0258,3,1555,solved
+6x6_medium,MA,Mutation rate,Rate 0.30,2,False,0.9333,1.4833,291,100022,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.30,3,False,0.9333,1.501,286,100002,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.30,4,True,1.0,0.0628,8,4199,solved
+6x6_medium,MA,Mutation rate,Rate 0.30,5,False,0.9333,1.5245,291,100034,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.30,6,True,1.0,0.0516,6,3380,solved
+6x6_medium,MA,Mutation rate,Rate 0.30,7,False,0.9333,1.4813,284,100056,evaluation budget
+6x6_medium,MA,Mutation rate,Rate 0.30,8,True,1.0,0.1042,15,7033,solved
+6x6_medium,MA,Mutation rate,Rate 0.30,9,False,0.9333,1.4847,287,100032,evaluation budget
+6x6_medium,MA,Population size,Population 50 (baseline),0,False,0.9333,1.495,420,100012,evaluation budget
+6x6_medium,MA,Population size,Population 50 (baseline),1,False,0.9333,1.4761,441,100035,evaluation budget
+6x6_medium,MA,Population size,Population 50 (baseline),2,False,0.9333,1.4809,444,100032,evaluation budget
+6x6_medium,MA,Population size,Population 50 (baseline),3,True,1.0,0.2113,42,14534,solved
+6x6_medium,MA,Population size,Population 50 (baseline),4,True,1.0,0.0572,7,3861,solved
+6x6_medium,MA,Population size,Population 50 (baseline),5,True,1.0,0.0846,13,5827,solved
+6x6_medium,MA,Population size,Population 50 (baseline),6,True,1.0,0.0764,9,5379,solved
+6x6_medium,MA,Population size,Population 50 (baseline),7,False,0.9333,1.4853,445,100058,evaluation budget
+6x6_medium,MA,Population size,Population 50 (baseline),8,True,1.0,0.0546,7,3699,solved
+6x6_medium,MA,Population size,Population 50 (baseline),9,True,1.0,0.0692,8,4758,solved
+6x6_medium,MA,Population size,Population 30,0,False,0.9333,1.0328,500,67728,generations
+6x6_medium,MA,Population size,Population 30,1,True,1.0,0.0554,11,3902,solved
+6x6_medium,MA,Population size,Population 30,2,False,0.9333,1.0044,500,65494,generations
+6x6_medium,MA,Population size,Population 30,3,False,0.9333,1.0032,500,65391,generations
+6x6_medium,MA,Population size,Population 30,4,True,1.0,0.0384,8,2665,solved
+6x6_medium,MA,Population size,Population 30,5,False,0.9333,1.0512,500,66486,generations
+6x6_medium,MA,Population size,Population 30,6,False,0.9333,1.011,500,65626,generations
+6x6_medium,MA,Population size,Population 30,7,True,1.0,0.0536,15,3474,solved
+6x6_medium,MA,Population size,Population 30,8,True,1.0,0.0327,6,2107,solved
+6x6_medium,MA,Population size,Population 30,9,False,0.9333,1.0264,500,67321,generations
+6x6_medium,MA,Population size,Population 100,0,True,1.0,0.104,6,6968,solved
+6x6_medium,MA,Population size,Population 100,1,True,1.0,0.1601,11,11136,solved
+6x6_medium,MA,Population size,Population 100,2,False,0.9333,1.5267,212,100099,evaluation budget
+6x6_medium,MA,Population size,Population 100,3,True,1.0,0.1935,12,13760,solved
+6x6_medium,MA,Population size,Population 100,4,True,1.0,0.0738,4,4752,solved
+6x6_medium,MA,Population size,Population 100,5,True,1.0,0.1373,9,9592,solved
+6x6_medium,MA,Population size,Population 100,6,True,1.0,0.1158,8,7542,solved
+6x6_medium,MA,Population size,Population 100,7,True,1.0,0.2318,15,14266,solved
+6x6_medium,MA,Population size,Population 100,8,True,1.0,0.076,5,4935,solved
+6x6_medium,MA,Population size,Population 100,9,True,1.0,0.1181,7,8015,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),0,False,0.9333,1.5014,420,100012,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),1,False,0.9333,1.4929,441,100035,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),2,False,0.9333,1.4798,444,100032,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),3,True,1.0,0.2114,42,14534,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),4,True,1.0,0.057,7,3861,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),5,True,1.0,0.0846,13,5827,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),6,True,1.0,0.0766,9,5379,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),7,False,0.9333,1.4818,445,100058,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),8,True,1.0,0.0548,7,3699,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),9,True,1.0,0.0677,8,4758,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),0,False,0.9333,1.522,420,100012,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),1,False,0.9333,1.4837,441,100035,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),2,False,0.9333,1.4899,444,100032,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),3,True,1.0,0.2141,42,14534,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),4,True,1.0,0.0576,7,3861,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),5,True,1.0,0.0857,13,5827,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),6,True,1.0,0.0775,9,5379,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),7,False,0.9333,1.495,445,100058,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),8,True,1.0,0.0554,7,3699,solved
+6x6_medium,MA,Elitism / survivors,Elitism 2 (baseline),9,True,1.0,0.0677,8,4758,solved
+6x6_medium,MA,Elitism / survivors,Elitism 0,0,False,0.9444,1.5161,406,100029,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 0,1,True,1.0,0.0537,6,3782,solved
+6x6_medium,MA,Elitism / survivors,Elitism 0,2,False,0.9333,1.4471,305,100048,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 0,3,False,0.9333,1.5222,388,100028,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 0,4,True,1.0,0.0561,6,3728,solved
+6x6_medium,MA,Elitism / survivors,Elitism 0,5,True,1.0,0.0847,11,5900,solved
+6x6_medium,MA,Elitism / survivors,Elitism 0,6,False,0.9333,1.4697,368,100046,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 0,7,False,0.9333,1.5072,421,100035,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 0,8,True,1.0,0.0714,10,5017,solved
+6x6_medium,MA,Elitism / survivors,Elitism 0,9,False,0.9333,1.5246,411,100032,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 10,0,True,1.0,1.3845,475,93916,solved
+6x6_medium,MA,Elitism / survivors,Elitism 10,1,True,1.0,0.6859,232,46505,solved
+6x6_medium,MA,Elitism / survivors,Elitism 10,2,False,0.9333,1.4043,500,95871,generations
+6x6_medium,MA,Elitism / survivors,Elitism 10,3,True,1.0,0.0999,19,7141,solved
+6x6_medium,MA,Elitism / survivors,Elitism 10,4,True,1.0,0.0522,7,3553,solved
+6x6_medium,MA,Elitism / survivors,Elitism 10,5,False,0.9333,1.424,500,96113,generations
+6x6_medium,MA,Elitism / survivors,Elitism 10,6,False,0.9333,1.4085,500,96167,generations
+6x6_medium,MA,Elitism / survivors,Elitism 10,7,False,0.9333,1.485,497,100025,evaluation budget
+6x6_medium,MA,Elitism / survivors,Elitism 10,8,True,1.0,0.1114,18,7918,solved
+6x6_medium,MA,Elitism / survivors,Elitism 10,9,True,1.0,0.0489,7,3369,solved
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),0,False,0.9333,1.5001,420,100012,evaluation budget
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),1,False,0.9333,1.4901,441,100035,evaluation budget
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),2,False,0.9333,1.4777,444,100032,evaluation budget
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),3,True,1.0,0.2107,42,14534,solved
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),4,True,1.0,0.057,7,3861,solved
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),5,True,1.0,0.0845,13,5827,solved
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),6,True,1.0,0.0761,9,5379,solved
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),7,False,0.9333,1.4838,445,100058,evaluation budget
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),8,True,1.0,0.0547,7,3699,solved
+6x6_medium,MA,Local search,Local search rate 0.2 (baseline),9,True,1.0,0.0679,8,4758,solved
+6x6_medium,MA,Local search,Local search off (rate 0),0,False,0.8778,0.4478,500,25000,generations
+6x6_medium,MA,Local search,Local search off (rate 0),1,False,0.8778,0.4371,500,25000,generations
+6x6_medium,MA,Local search,Local search off (rate 0),2,True,1.0,0.0338,38,1900,solved
+6x6_medium,MA,Local search,Local search off (rate 0),3,True,1.0,0.0331,38,1900,solved
+6x6_medium,MA,Local search,Local search off (rate 0),4,False,0.8778,0.4478,500,25000,generations
+6x6_medium,MA,Local search,Local search off (rate 0),5,False,0.9333,0.4508,500,25000,generations
+6x6_medium,MA,Local search,Local search off (rate 0),6,False,0.9333,0.4436,500,25000,generations
+6x6_medium,MA,Local search,Local search off (rate 0),7,False,0.8667,0.4425,500,25000,generations
+6x6_medium,MA,Local search,Local search off (rate 0),8,True,1.0,0.0405,48,2400,solved
+6x6_medium,MA,Local search,Local search off (rate 0),9,False,0.9333,0.443,500,25000,generations
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),0,True,1.0,0.1486,5,10904,solved
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),1,False,0.9333,1.432,105,100018,evaluation budget
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),2,True,1.0,0.142,5,10293,solved
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),3,True,1.0,0.1204,4,8769,solved
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),4,True,1.0,0.1052,3,7786,solved
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),5,True,1.0,0.1389,4,10613,solved
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),6,False,0.9333,1.4072,107,100020,evaluation budget
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),7,True,1.0,0.2138,8,15982,solved
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),8,True,1.0,0.1049,3,7773,solved
+6x6_medium,MA,Local search,Local search on every child (rate 1.0),9,True,1.0,0.1955,6,14739,solved
+6x6_medium,MA,Local search,Local search 20 steps,0,False,0.9333,1.4524,366,100048,evaluation budget
+6x6_medium,MA,Local search,Local search 20 steps,1,True,1.0,0.1353,21,9707,solved
+6x6_medium,MA,Local search,Local search 20 steps,2,True,1.0,0.0442,2,3088,solved
+6x6_medium,MA,Local search,Local search 20 steps,3,True,1.0,0.0479,3,3387,solved
+6x6_medium,MA,Local search,Local search 20 steps,4,True,1.0,0.0665,7,4614,solved
+6x6_medium,MA,Local search,Local search 20 steps,5,True,1.0,0.0625,5,4387,solved
+6x6_medium,MA,Local search,Local search 20 steps,6,False,0.9333,1.4655,433,100038,evaluation budget
+6x6_medium,MA,Local search,Local search 20 steps,7,True,1.0,0.0417,2,2852,solved
+6x6_medium,MA,Local search,Local search 20 steps,8,True,1.0,0.0246,1,1535,solved
+6x6_medium,MA,Local search,Local search 20 steps,9,True,1.0,0.0247,1,1533,solved
