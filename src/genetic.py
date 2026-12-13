@@ -10,7 +10,7 @@ import random
 import time
 
 from src.kenken import check_values
-from src.progress import make_progress
+from src.kenken import make_progress
 
 
 def _rng(rng):
@@ -266,7 +266,7 @@ def solve_ga(puzzle, pop_size=100, generations=500, mutation_rate=0.15,
     after that many stagnant generations.  Reproducible with ``seed``.
 
     ``on_progress`` is optional: when supplied it receives generation and
-    final :class:`src.progress.SolverProgress` events.  With ``None`` the
+    final :class:`src.kenken.SolverProgress` events.  With ``None`` the
     solver behaves exactly as before.
     """
     for name, value, allowed in (("selection", selection, SELECTIONS),

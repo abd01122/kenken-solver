@@ -9,10 +9,9 @@ extra dependencies.  Reuses the unchanged backend:
   src.memetic     : solve_memetic
   src.metrics     : run_with_metrics (independent verification + metrics)
   src.experiments : run_experiments  ("Compare All" backend)
-  src.settings    : (via experiments)
 
 The only backend addition is an optional ``on_progress`` callback on the three
-solvers (see ``src/progress.py``).  With no callback, results are unchanged.
+solvers (see ``src/kenken.py``).  With no callback, results are unchanged.
 The GUI uses it for the live "watch it solve" board and statistics.
 
 Launch:  python main.py            (this GUI)
@@ -42,7 +41,7 @@ from src.genetic import solve_ga
 from src.memetic import solve_memetic
 from src.metrics import run_with_metrics
 from src.experiments import run_experiments
-from src.settings import settings_for
+from src.experiments import settings_for
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)

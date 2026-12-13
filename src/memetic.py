@@ -12,7 +12,7 @@ from src.genetic import (random_individual, compute_fitness, _is_perfect,
                          conflicted_cells, conflicted_rows, swap_allowed,
                          roulette_selection, one_point_row_crossover,
                          inversion_mutation, SELECTIONS, CROSSOVERS, MUTATIONS)
-from src.progress import make_progress
+from src.kenken import make_progress
 
 
 def hill_climb(ind, fit, puzzle, max_steps, rng, counter=None, trace=None):
@@ -90,7 +90,7 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
     evaluations, generations, restarts, history, eval_history, stopped_by.
 
     ``on_progress`` is optional: when supplied it receives generation and
-    final :class:`src.progress.SolverProgress` events (with local-search
+    final :class:`src.kenken.SolverProgress` events (with local-search
     statistics in the generation details).  With ``None`` the solver behaves
     exactly as before.
     """

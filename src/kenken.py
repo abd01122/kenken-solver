@@ -10,6 +10,9 @@ and "=" for a single cell.  Common aliases (x, X, "×", "÷", "−", surrounding
 whitespace) are normalised.  This module has no dependencies beyond the
 standard library.
 """
+
+from dataclasses import dataclass, field
+from typing import Any, Dict, List, Optional
 import json
 import itertools
 import os
@@ -523,3 +526,32 @@ def find_puzzle_path(name):
         if os.path.exists(path):
             return path
     raise PuzzleError("puzzle not found: %s" % name, ["not found"])
+
+
+# ---- Progress events for live views (formerly src/progress.py) ----
+
+@dataclass
+class SolverProgress:
+    """One live update emitted while a solver is running.
+
+    ``grid`` is a snapshot: changing the solver's grid afterwards never changes
+    an event that was already sent to the UI.
+    """
+
+    event_type: str
+    message: str
+    grid: Optional[List[List[int]]] = None
+    elapsed_time: float = 0.0
+    details: Dict[str, Any] = field(default_factory=dict)
+
+
+def make_progress(event_type, message, grid=None, elapsed_time=0.0, **details):
+    """Build a progress event with an independent copy of ``grid``."""
+    snapshot = [row[:] for row in grid] if grid is not None else None
+    return SolverProgress(
+        event_type=event_type,
+        message=message,
+        grid=snapshot,
+        elapsed_time=elapsed_time,
+        details=dict(details),
+    )

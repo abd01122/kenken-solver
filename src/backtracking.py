@@ -7,7 +7,7 @@ constraint_checks, aborted, stopped_by).  Search can be bounded with
 """
 import time
 
-from src.progress import make_progress
+from src.kenken import make_progress
 
 
 def solve_backtracking(puzzle, stats=None, time_limit=None, max_nodes=None, seed=None,
@@ -16,7 +16,7 @@ def solve_backtracking(puzzle, stats=None, time_limit=None, max_nodes=None, seed
 
     ``seed`` is accepted for interface compatibility and ignored (backtracking
     is deterministic).  ``on_progress`` is an optional callback that receives
-    :class:`src.progress.SolverProgress` events; leaving it ``None`` keeps the
+    :class:`src.kenken.SolverProgress` events; leaving it ``None`` keeps the
     original behaviour and adds no work."""
     if stats is None:
         stats = {}
