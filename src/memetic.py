@@ -10,18 +10,21 @@ import time
 from src.genetic import (random_individual, compute_fitness, _is_perfect,
                          tournament_selection, crossover, mutate,
                          conflicted_cells, conflicted_rows, swap_allowed)
+from src.progress import make_progress
 
 
-def hill_climb(ind, fit, puzzle, max_steps, rng, counter=None):
+def hill_climb(ind, fit, puzzle, max_steps, rng, counter=None, trace=None):
     """Pruned first-improvement hill climbing by row swaps.
 
     Scans conflicted rows in shuffled order; applies the best domain-preserving
     swap in a row; stops at a local optimum or after ``max_steps`` moves.
-    Returns (individual, fitness).  ``counter`` counts evaluations.  Produces
-    exactly the same result as scanning every swap, with fewer evaluations.
+    Returns (individual, fitness).  ``counter`` counts evaluations.  ``trace``
+    (if given) receives the number of improving swaps.  Produces exactly the
+    same result as scanning every swap, with fewer evaluations.
     """
     n = puzzle.size
     domains = puzzle.domains
+    steps = 0
     for _ in range(max_steps):
         if fit >= 1.0:
             break
@@ -50,10 +53,13 @@ def hill_climb(ind, fit, puzzle, max_steps, rng, counter=None):
                 i, j = best_swap
                 ind[row][i], ind[row][j] = ind[row][j], ind[row][i]
                 fit = best_fit
+                steps += 1
                 moved = True
                 break
         if not moved:
             break
+    if trace is not None:
+        trace["steps"] = steps
     return ind, fit
 
 
@@ -69,7 +75,8 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
                   elitism=2, local_search_freq=1, verbose=False, seed=None,
                   max_evaluations=None, time_limit=None, tournament_size=3,
                   patience=None, guided_mutation=False, local_search_steps=20,
-                  local_search_rate=1.0, stats=None, **_ignored):
+                  local_search_rate=1.0, stats=None, on_progress=None,
+                  **_ignored):
     """Memetic algorithm; returns (best, best_fitness, history).
 
     GA (selection/crossover/mutation/elitism/restarts) plus periodic local
@@ -78,6 +85,11 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
     ``guided_mutation`` defaults to False.  Reproducible with ``seed``;
     ``max_evaluations`` / ``time_limit`` bound the search; ``stats`` collects
     evaluations, generations, restarts, history, eval_history, stopped_by.
+
+    ``on_progress`` is optional: when supplied it receives generation and
+    final :class:`src.progress.SolverProgress` events (with local-search
+    statistics in the generation details).  With ``None`` the solver behaves
+    exactly as before.
     """
     n = puzzle.size
     rng = random.Random(seed) if seed is not None else random
@@ -93,6 +105,13 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
     eval_history = []
     stopped_by = "generations"
     counter = {"evaluations": 0}
+    local_steps_total = 0
+
+    def emit(event_type, message, grid=None, **details):
+        if on_progress is not None:
+            on_progress(make_progress(
+                event_type, message, grid,
+                time.monotonic() - start, **details))
 
     def fitness(ind):
         nonlocal evaluations
@@ -101,13 +120,16 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
         return compute_fitness(ind, puzzle)
 
     def learn(ind):
-        nonlocal evaluations
+        nonlocal evaluations, local_steps_total
         cur = compute_fitness(ind, puzzle, counter)
         evaluations = counter["evaluations"]
         if cur >= 1.0:
             return ind
-        out, _ = hill_climb(ind, cur, puzzle, local_search_steps, rng, counter)
+        trace = {}
+        out, _ = hill_climb(ind, cur, puzzle, local_search_steps, rng, counter,
+                            trace=trace)
         evaluations = counter["evaluations"]
+        local_steps_total += trace.get("steps", 0)
         return out
 
     pop = []
@@ -119,6 +141,7 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
     best = None
     best_fitness = -2.0
     stuck = 0
+    emit("start", "Memetic algorithm started with a population of %d." % pop_size)
 
     def budget_left():
         if max_evaluations is not None and evaluations >= max_evaluations:
@@ -143,6 +166,17 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
         eval_history.append(evaluations)
         if verbose and gen % 20 == 0:
             print("generation", gen, "best fitness", round(best_fitness, 4))
+        emit("generation",
+             "Generation %d: best fitness %.4f (%d local-search moves)."
+             % (gen + 1, best_fitness, local_steps_total),
+             best,
+             generation=gen + 1,
+             best_fitness=best_fitness,
+             generation_best_fitness=top,
+             average_fitness=sum(fits) / len(fits),
+             evaluations=evaluations,
+             local_search_steps=local_steps_total,
+             restarts=restarts)
         gen += 1
         if _is_perfect(best_fitness):
             stopped_by = "solved"
@@ -183,6 +217,9 @@ def solve_memetic(puzzle, pop_size=50, generations=200, mutation_rate=0.15,
         best_fitness = compute_fitness(best, puzzle)
     if _is_perfect(best_fitness):
         stopped_by = "solved"
+        emit("solution_found", "Solution found.", best)
+    else:
+        emit("stopped", "Search stopped: %s." % stopped_by, best)
 
     if stats is not None:
         stats["evaluations"] = evaluations

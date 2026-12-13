@@ -111,7 +111,7 @@ def _clean_params(algo, params):
 
 
 def run_experiments(puzzles=None, trials=3, base_seed=0, bt_runs=1, quick=False,
-                    time_limit=10.0, config=None, log=print, **_ignored):
+                    time_limit=30.0, config=None, log=print, **_ignored):
     """Run all three algorithms; returns (summary, rows)."""
     if config is None:
         if puzzles is None:
@@ -247,7 +247,7 @@ def main(argv=None):
     parser.add_argument("--quick", action="store_true")
     parser.add_argument("--no-charts", action="store_true")
     parser.add_argument("--out", default=os.path.join(ROOT, "data", "results"))
-    parser.add_argument("--time-limit", type=float, default=10.0)
+    parser.add_argument("--time-limit", type=float, default=30.0)
     args = parser.parse_args(argv)
 
     # validate puzzle files early

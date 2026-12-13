@@ -10,6 +10,7 @@ import random
 import time
 
 from src.kenken import check_values
+from src.progress import make_progress
 
 
 def _rng(rng):
@@ -198,7 +199,7 @@ def mutate(ind, rate, rng=None, domains=None, hot_rows=None,
 def solve_ga(puzzle, pop_size=100, generations=500, mutation_rate=0.15,
              elitism=2, verbose=False, seed=None, max_evaluations=None,
              time_limit=None, tournament_size=3, patience=None,
-             guided_mutation=True, stats=None, **_ignored):
+             guided_mutation=True, stats=None, on_progress=None, **_ignored):
     """Genetic algorithm; returns (best, best_fitness, history).
 
     ``history`` records best fitness per generation; ``stats`` (if given)
@@ -206,6 +207,10 @@ def solve_ga(puzzle, pop_size=100, generations=500, mutation_rate=0.15,
     stopped_by, seed.  ``max_evaluations`` caps total fitness evaluations;
     ``time_limit`` caps seconds; ``patience`` restarts half the population
     after that many stagnant generations.  Reproducible with ``seed``.
+
+    ``on_progress`` is optional: when supplied it receives generation and
+    final :class:`src.progress.SolverProgress` events.  With ``None`` the
+    solver behaves exactly as before.
     """
     n = puzzle.size
     rng = random.Random(seed) if seed is not None else random
@@ -221,6 +226,12 @@ def solve_ga(puzzle, pop_size=100, generations=500, mutation_rate=0.15,
 
     counter = {"evaluations": 0}
 
+    def emit(event_type, message, grid=None, **details):
+        if on_progress is not None:
+            on_progress(make_progress(
+                event_type, message, grid,
+                time.monotonic() - start, **details))
+
     def fitness(ind):
         nonlocal evaluations
         evaluations += 1
@@ -231,6 +242,7 @@ def solve_ga(puzzle, pop_size=100, generations=500, mutation_rate=0.15,
     best = None
     best_fitness = -2.0
     stuck = 0
+    emit("start", "Genetic algorithm started with a population of %d." % pop_size)
 
     def budget_left():
         if max_evaluations is not None and evaluations >= max_evaluations:
@@ -255,6 +267,14 @@ def solve_ga(puzzle, pop_size=100, generations=500, mutation_rate=0.15,
         eval_history.append(evaluations)
         if verbose and gen % 50 == 0:
             print("generation", gen, "best fitness", round(best_fitness, 4))
+        emit("generation",
+             "Generation %d: best fitness %.4f." % (gen + 1, best_fitness),
+             best,
+             generation=gen + 1,
+             best_fitness=best_fitness,
+             generation_best_fitness=top,
+             average_fitness=sum(fits) / len(fits),
+             evaluations=evaluations)
         gen += 1
         if _is_perfect(best_fitness):
             stopped_by = "solved"
@@ -292,6 +312,9 @@ def solve_ga(puzzle, pop_size=100, generations=500, mutation_rate=0.15,
         best_fitness = compute_fitness(best, puzzle)
     if _is_perfect(best_fitness):
         stopped_by = "solved"
+        emit("solution_found", "Solution found.", best)
+    else:
+        emit("stopped", "Search stopped: %s." % stopped_by, best)
 
     if stats is not None:
         stats["evaluations"] = evaluations

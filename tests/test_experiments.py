@@ -201,6 +201,8 @@ def test_command_line_run_writes_all_files(tmp_path, monkeypatch, capsys):
     for name in ("comparison.csv", "trials.csv", "results.json"):
         assert (tmp_path / name).exists()
     assert not (tmp_path / "success_rate.png").exists()
+    saved = json.loads((tmp_path / "results.json").read_text(encoding="utf-8"))
+    assert saved["config"]["time_limit"] == 30.0
 
 
 def test_command_line_rejects_an_invalid_puzzle_file(tmp_path, monkeypatch):

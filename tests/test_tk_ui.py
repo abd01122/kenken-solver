@@ -5,6 +5,7 @@ duplicated; these verify the GUI wiring + conversion into existing Cage format.
 """
 import json
 import os
+import time
 
 import pytest
 
@@ -342,6 +343,44 @@ def test_all_three_algorithms_on_custom(monkeypatch, tmp_path):
         root.destroy()
 
 
+def test_ga_solves_6x6_with_gui_defaults(monkeypatch, tmp_path):
+    """The GUI must use the tuned 6x6 preset, not the old hardcoded small budget."""
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        puzzle = load_puzzle_from_json(os.path.join(PUZZLE_DIR, "6x6_medium.json"))
+        app.active_data = puzzle_to_dict(puzzle)
+        app.active_name = "6x6_medium"
+        app.algorithm.set("Genetic Algorithm")
+        m = app._run_solver(puzzle, "6x6_medium")
+        assert m.solved and puzzle.solved_with(m.solution)
+    finally:
+        root.destroy()
+
+
+def test_solve_settings_seed_time_and_9x9_warning(monkeypatch, tmp_path):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        app.active_data = puzzle_to_dict(
+            load_puzzle_from_json(os.path.join(PUZZLE_DIR, "9x9_hard.json")))
+        app.size_choice.set("9x9")
+        app.algorithm.set("Genetic Algorithm")
+        app._update_algo_note()
+        assert "9x9 is hard" in app.algo_note_var.get()
+        params = app._solver_params(app._active_puzzle())
+        assert params["seed"] == 2
+        assert params["time_limit"] == 30.0
+        assert params["max_evaluations"] == ui.settings_for(9)["budget"]
+        assert "9x9 is hard" in app.algo_note_var.get()
+
+        # a bad seed must be reported before any worker starts
+        app.seed_var.set("not a number")
+        app.solve()
+        assert "Seed" in app.status.cget("text")
+        assert app.progress_queue is None
+    finally:
+        root.destroy()
+
+
 def test_solve_backtracking_direct():
     puzzle = _get_solver_test_puzzle()
     assert solve_backtracking(puzzle) and puzzle.is_solved()
@@ -379,6 +418,29 @@ def test_compare_all_on_custom_puzzle(monkeypatch, tmp_path):
         assert len(summary) == 3
         assert all(s["puzzle"] == "_compare_tmp" or s["puzzle"] == "custom4" or s["puzzle"]
                    for s in summary)
+    finally:
+        root.destroy()
+
+
+# ---------- live solving view ----------
+
+def test_live_solve_animates_and_finishes(monkeypatch, tmp_path):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        app.algorithm.set("Backtracking")
+        app.speed_var.set("Fast")
+        app._on_speed_change()
+        app.solve()
+        deadline = time.time() + 15
+        while app.progress_queue is not None and time.time() < deadline:
+            root.update()
+            time.sleep(0.01)
+        assert app.progress_queue is None
+        assert app.last_solution is not None
+        assert app.result_var.get().splitlines()[0].startswith("Algorithm: Backtracking")
+        assert "finished" in app.progress_var.get()
+        assert app.solve_btn.state() == ()
+        assert app.compare_btn.state() == ()
     finally:
         root.destroy()
 
