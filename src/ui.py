@@ -155,6 +155,7 @@ class KenKenApp:
         self.size_combo = ttk.Combobox(sel, values=GUI_SIZES, textvariable=self.size_choice,
                                        state="readonly", width=6)
         self.size_combo.grid(row=0, column=1, sticky="w")
+        self.size_combo.bind("<<ComboboxSelected>>", self._on_size_selected)
         ttk.Label(sel, text="Predefined").grid(row=0, column=2, sticky="w", padx=(10, 0))
         self.puzzle_combo = ttk.Combobox(sel, textvariable=self.puzzle_choice, width=24)
         self.puzzle_combo.grid(row=0, column=3, sticky="w")
@@ -307,6 +308,13 @@ class KenKenApp:
         if os.path.exists(name):
             return name
         return os.path.join(PUZZLE_DIR, name + ".json")
+
+    def _on_size_selected(self, _event=None):
+        """Load the predefined puzzle that matches the chosen grid size."""
+        label = self.size_choice.get().replace("x", "\u00d7")
+        if label in PREDEFINED_FILES:
+            self.puzzle_choice.set(label)
+            self.load_predefined()
 
     def load_predefined(self, first=False):
         name = self.puzzle_choice.get()

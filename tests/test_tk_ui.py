@@ -73,6 +73,21 @@ def test_predefined_puzzles_are_auto_discovered(monkeypatch, tmp_path):
         root.destroy()
 
 
+def test_size_selector_loads_matching_predefined_puzzle(monkeypatch, tmp_path):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        for size, name, expected in (("6x6", "6x6_medium", 6),
+                                     ("9x9", "9x9_hard", 9)):
+            app.size_choice.set(size)
+            app._on_size_selected()
+            assert app.active_name == name
+            assert app.active_data["size"] == expected
+            assert app.size_choice.get() == size
+        assert app.size_combo.bind("<<ComboboxSelected>>")
+    finally:
+        root.destroy()
+
+
 # ---------- custom puzzle editor ----------
 
 def test_cage_creation_converts_to_existing_cage_format(monkeypatch, tmp_path):
