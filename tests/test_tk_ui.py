@@ -195,6 +195,50 @@ def test_every_operation_and_target(monkeypatch, tmp_path, label, symbol):
         root.destroy()
 
 
+@pytest.mark.parametrize("label,name", [("- (Subtraction)", "Subtraction"),
+                                        ("/ (Division)", "Division")])
+def test_difference_and_ratio_cages_require_exactly_two_cells(monkeypatch, tmp_path, label, name):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        for cells in ({(0, 0)}, {(0, 0), (0, 1), (0, 2)}):
+            app.editor_new()
+            app.ed_size.set(4)
+            app.ed_size_combo.set("4x4")
+            app.ed_selected = set(cells)
+            app.op_combo.set(label)
+            app.target_var.set("1")
+            app.save_cage()
+            assert app.ed_cages == []
+            message = app.ed_status.cget("text")
+            assert name in message and "exactly 2" in message
+            assert app.status.cget("text") == message
+
+        app.ed_selected = {(0, 0), (0, 1)}
+        app.op_combo.set(label)
+        app.target_var.set("1" if name == "Subtraction" else "2")
+        app.save_cage()
+        assert len(app.ed_cages) == 1
+        assert app.ed_cages[0]["operation"] == ("-" if name == "Subtraction" else "/")
+    finally:
+        root.destroy()
+
+
+def test_editor_target_error_is_visible_in_editor(monkeypatch, tmp_path):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        app.editor_new()
+        app.ed_size.set(4)
+        app.ed_size_combo.set("4x4")
+        app.ed_selected = {(0, 0), (0, 1)}
+        app.op_combo.set("+ (Addition)")
+        app.target_var.set("5+")
+        app.save_cage()
+        assert app.ed_cages == []
+        assert "whole number" in app.ed_status.cget("text")
+    finally:
+        root.destroy()
+
+
 def test_single_cell_operation(monkeypatch, tmp_path):
     root, app = make_app(monkeypatch, tmp_path)
     try:

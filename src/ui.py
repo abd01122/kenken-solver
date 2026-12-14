@@ -186,7 +186,8 @@ class KenKenApp:
         self.ed_size_combo.bind("<<ComboboxSelected>>", lambda e: self.editor_set_size())
         ttk.Button(ed, text="New empty grid", command=self.editor_new).grid(row=0, column=2, padx=4)
 
-        ttk.Label(ed, text="Click cells to select; click again to deselect.").grid(
+        ttk.Label(ed, text="Click cells to select; click again to deselect.\n"
+                           "- and / cages need exactly 2 cells; + and * accept more.").grid(
             row=1, column=0, columnspan=3, sticky="w")
         ttk.Label(ed, text="Operation").grid(row=2, column=0, sticky="w")
         self.op_combo = ttk.Combobox(ed, values=OP_LABELS, state="readonly", width=16)
@@ -493,23 +494,36 @@ class KenKenApp:
         # any integer target is accepted; achievability is not validated
         return v
 
+    def _editor_error(self, text):
+        """Show a save/validation error inside the editor tab, not only the status bar."""
+        self.ed_status.config(text=text, foreground="#b42318")
+        self.set_status(text)
+
     def save_cage(self):
         n = self.ed_size.get()
         cells = sorted([list(c) for c in self.ed_selected])
         if not cells:
-            self.set_status("Select at least one cell.")
+            self._editor_error("Select at least one cell.")
             return
         op_label = self.op_combo.get()
         operation = OP_TO_SYMBOL.get(op_label, "+")
         try:
             target = self._read_target()
         except ValueError as e:
-            self.set_status(str(e))
+            self._editor_error(str(e))
             return
         # single-cell cage
         single = len(cells) == 1
         if operation == "=" and not single:
-            self.set_status("Single Cell operation needs exactly one cell.")
+            self._editor_error("Single Cell needs exactly 1 cell; you selected %d."
+                               % len(cells))
+            return
+        if operation in ("-", "/") and len(cells) != 2:
+            name = "Subtraction" if operation == "-" else "Division"
+            self._editor_error(
+                "%s needs exactly 2 connected cells; you selected %d. "
+                "Click a selected cell to deselect it, then try again."
+                % (name, len(cells)))
             return
         if single:
             operation = "="   # normalize single cell to '=' for validation + storage
@@ -523,7 +537,7 @@ class KenKenApp:
         if not is_connected(cells):
             errors.append("Cage cells must be connected horizontally or vertically.")
         if errors:
-            self.set_status("; ".join(errors))
+            self._editor_error("; ".join(errors))
             return
         # convert GUI input into the existing Cage/JSON format used by solvers
         operation = "=" if single else operation
@@ -625,7 +639,7 @@ class KenKenApp:
         data = self._editor_data()
         errors = validate_puzzle_data(data)
         if errors:
-            self.set_status("Cannot use: " + "; ".join(errors))
+            self._editor_error("Cannot use: " + "; ".join(errors))
             return
         self.active_data = data
         self.active_name = self.ed_name.get().strip() or "my_puzzle"
@@ -641,18 +655,18 @@ class KenKenApp:
         data = self._editor_data()
         stem = safe_file_name(self.ed_name.get().strip())
         if not stem:
-            self.set_status("Enter a name with usable characters.")
+            self._editor_error("Enter a name with usable characters.")
             return
         errors = validate_puzzle_data(data)
         if errors:
-            self.set_status("Cannot save invalid puzzle: " + "; ".join(errors))
+            self._editor_error("Cannot save invalid puzzle: " + "; ".join(errors))
             return
         os.makedirs(CUSTOM_DIR, exist_ok=True)
         target = os.path.join(CUSTOM_DIR, stem + ".json")
         try:
             save_puzzle_to_json(data, target, name=stem)   # same JSON format
         except Exception as e:
-            self.set_status("Save failed: %s" % e)
+            self._editor_error("Save failed: %s" % e)
             return
         self.active_data = data
         self.active_name = stem
@@ -667,13 +681,13 @@ class KenKenApp:
         data = self._editor_data()
         errors = validate_puzzle_data(data)
         if errors:
-            self.set_status("Invalid: " + "; ".join(errors))
+            self._editor_error("Invalid: " + "; ".join(errors))
             return
         try:
             puzzle = puzzle_from_dict(data)
             n = count_solutions(puzzle, limit=1, time_limit=10)
         except Exception as e:
-            self.set_status("Cannot check: %s" % e)
+            self._editor_error("Cannot check: %s" % e)
             return
         self.set_status("This puzzle has a solution." if n >= 1 else "This puzzle has NO solution.")
 
