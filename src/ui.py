@@ -335,6 +335,15 @@ class KenKenApp:
         self.active_data = puzzle_to_dict(puzzle)
         self.size_choice.set("%dx%d" % (puzzle.size, puzzle.size))
         self.last_solution = None
+        if first:
+            # Keep the editor as a clean slate on startup, but matched to the board.
+            self.ed_size.set(puzzle.size)
+            self.ed_size_combo.set("%dx%d" % (puzzle.size, puzzle.size))
+        else:
+            # A user-initiated load replaces the editor contents too, so stale
+            # cages can never overwrite the newly loaded puzzle.
+            self._load_editor_from_active()
+            self._editor_validate()
         self.draw_board()
         self.set_status("Loaded %s" % self.active_name)
 
@@ -355,6 +364,8 @@ class KenKenApp:
         self.active_data = puzzle_to_dict(puzzle)
         self.size_choice.set("%dx%d" % (puzzle.size, puzzle.size))
         self.last_solution = None
+        self._load_editor_from_active()
+        self._editor_validate()
         self.draw_board()
         self.set_status("Loaded custom %s" % self.active_name)
 
@@ -460,6 +471,7 @@ class KenKenApp:
         self.ed_editing = None
         self.active_data = {"size": n, "cages": []}
         self.active_name = "my_puzzle"
+        self.ed_name.set("my_puzzle")
         self.puzzle_path = None
         self.last_solution = None
         self.refresh_cage_list()
@@ -568,6 +580,18 @@ class KenKenApp:
     def _sync_editor_to_active(self):
         n = self.ed_size.get()
         self.active_data = {"size": n, "cages": copy.deepcopy(self.ed_cages)}
+        self.size_choice.set("%dx%d" % (n, n))
+
+    def _load_editor_from_active(self):
+        """Mirror the active puzzle into the editor so both stay in sync."""
+        n = int(self.active_data["size"])
+        self.ed_size.set(n)
+        self.ed_size_combo.set("%dx%d" % (n, n))
+        self.ed_cages = copy.deepcopy(self.active_data.get("cages", []))
+        self.ed_selected = set()
+        self.ed_editing = None
+        self.ed_name.set(self.active_name or "my_puzzle")
+        self.refresh_cage_list()
 
     def refresh_cage_list(self):
         self.cage_list.delete(0, tk.END)
@@ -576,11 +600,16 @@ class KenKenApp:
             self.cage_list.insert(tk.END, "Cage %d: %s cells=%s target=%d%s"
                                   % (i + 1, cage["operation"], cage["cells"], cage["target"], op))
 
+    def _refresh_solve_state(self):
+        complete = not validate_puzzle_data(self.active_data)
+        busy = self.progress_queue is not None
+        self.solve_btn.state(["!disabled"] if (complete and not busy) else ["disabled"])
+        return complete
+
     def _editor_validate(self):
         self._sync_editor_to_active()
         errors = validate_puzzle_data(self.active_data, allow_incomplete=True)
-        complete = not validate_puzzle_data(self.active_data)
-        self.solve_btn.state(["!disabled"] if complete else ["disabled"])
+        complete = self._refresh_solve_state()
         if complete:
             self.ed_status.config(text="Valid puzzle: every cell in exactly one cage.", foreground="green")
         else:
@@ -588,50 +617,60 @@ class KenKenApp:
             self.ed_status.config(text=("; ".join(short[:2]) if short else "Incomplete puzzle."),
                                   foreground="blue")
 
+    def _editor_data(self):
+        """A detached copy of the editor puzzle; never mutates the active puzzle."""
+        return {"size": self.ed_size.get(), "cages": copy.deepcopy(self.ed_cages)}
+
     def use_editor_puzzle(self):
-        self._sync_editor_to_active()
-        errors = validate_puzzle_data(self.active_data)
+        data = self._editor_data()
+        errors = validate_puzzle_data(data)
         if errors:
             self.set_status("Cannot use: " + "; ".join(errors))
             return
+        self.active_data = data
         self.active_name = self.ed_name.get().strip() or "my_puzzle"
         self.puzzle_path = None
         self.size_choice.set("%dx%d" % (self.active_data["size"], self.active_data["size"]))
         self.last_solution = None
         self.draw_board()
-        self.solve_btn.state(["!disabled"])
+        self._refresh_solve_state()
         self._update_algo_note()
         self.set_status("Using editor puzzle '%s'." % self.active_name)
 
     def save_custom(self):
-        self._sync_editor_to_active()
+        data = self._editor_data()
         stem = safe_file_name(self.ed_name.get().strip())
         if not stem:
             self.set_status("Enter a name with usable characters.")
             return
-        errors = validate_puzzle_data(self.active_data)
+        errors = validate_puzzle_data(data)
         if errors:
             self.set_status("Cannot save invalid puzzle: " + "; ".join(errors))
             return
         os.makedirs(CUSTOM_DIR, exist_ok=True)
         target = os.path.join(CUSTOM_DIR, stem + ".json")
         try:
-            save_puzzle_to_json(self.active_data, target, name=stem)   # same JSON format
+            save_puzzle_to_json(data, target, name=stem)   # same JSON format
         except Exception as e:
             self.set_status("Save failed: %s" % e)
             return
+        self.active_data = data
+        self.active_name = stem
         self.puzzle_path = target
+        self.last_solution = None
+        self.size_choice.set("%dx%d" % (data["size"], data["size"]))
+        self._refresh_solve_state()
         self.refresh_puzzle_list()
         self.set_status("Saved custom puzzle to %s" % target)
 
     def check_solvable(self):
-        self._sync_editor_to_active()
-        errors = validate_puzzle_data(self.active_data)
+        data = self._editor_data()
+        errors = validate_puzzle_data(data)
         if errors:
             self.set_status("Invalid: " + "; ".join(errors))
             return
         try:
-            puzzle = self._active_puzzle()
+            puzzle = puzzle_from_dict(data)
             n = count_solutions(puzzle, limit=1, time_limit=10)
         except Exception as e:
             self.set_status("Cannot check: %s" % e)
@@ -892,7 +931,7 @@ class KenKenApp:
 
     def _solve_done(self, m, err, puzzle, algo):
         self._finish_progress()
-        self.solve_btn.state(["!disabled"])
+        self._refresh_solve_state()
         self.compare_btn.state(["!disabled"])
         if err is not None or m is None:
             self.result_var.set("%s failed: %s" % (algo, err))

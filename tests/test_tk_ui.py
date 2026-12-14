@@ -83,7 +83,68 @@ def test_size_selector_loads_matching_predefined_puzzle(monkeypatch, tmp_path):
             assert app.active_name == name
             assert app.active_data["size"] == expected
             assert app.size_choice.get() == size
+            assert app.ed_size.get() == expected
+            assert len(app.ed_cages) == len(app.active_data["cages"]) > 0
+            assert not app.solve_btn.instate(["disabled"])
         assert app.size_combo.bind("<<ComboboxSelected>>")
+    finally:
+        root.destroy()
+
+
+def test_editor_size_change_then_predefined_load_reenables_solve(monkeypatch, tmp_path):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        app.ed_size_combo.set("6x6")
+        app.editor_set_size()
+        assert app.active_name == "my_puzzle"
+        assert app.active_data["size"] == 6
+        assert app.size_choice.get() == "6x6"
+        assert app.solve_btn.instate(["disabled"])
+
+        app.size_choice.set("9x9")
+        app._on_size_selected()
+        assert app.active_name == "9x9_hard"
+        assert app.active_data["size"] == 9
+        assert app.ed_size.get() == 9
+        assert len(app.ed_cages) == len(app.active_data["cages"]) > 0
+        assert not app.solve_btn.instate(["disabled"])
+    finally:
+        root.destroy()
+
+
+def test_loaded_predefined_puzzle_is_not_overwritten_by_stale_editor(monkeypatch, tmp_path):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        app.puzzle_choice.set(ui.PREDEFINED_LABELS["6x6_medium"])
+        app.load_predefined()
+        assert app.active_data["size"] == 6
+        assert app.ed_size.get() == 6
+        assert len(app.ed_cages) == len(app.active_data["cages"]) > 0
+
+        app._sync_editor_to_active()
+        assert app.active_data["size"] == 6
+        assert len(app.active_data["cages"]) == len(app.ed_cages)
+    finally:
+        root.destroy()
+
+
+def test_invalid_editor_actions_do_not_clobber_loaded_puzzle(monkeypatch, tmp_path):
+    root, app = make_app(monkeypatch, tmp_path)
+    try:
+        before = json.loads(json.dumps(app.active_data))
+        assert app.ed_cages == []
+
+        app.use_editor_puzzle()
+        assert app.active_data == before
+        assert not app.solve_btn.instate(["disabled"])
+
+        app.save_custom()
+        assert app.active_data == before
+        assert not app.solve_btn.instate(["disabled"])
+
+        app.check_solvable()
+        assert app.active_data == before
+        assert not app.solve_btn.instate(["disabled"])
     finally:
         root.destroy()
 
